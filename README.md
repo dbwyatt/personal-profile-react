@@ -25,7 +25,7 @@ For Docker-based development, run `docker build -t daniel-portfolio .` and then
 ## GitHub Pages
 
 In **Settings > Pages > Build and deployment**, set **Source** to **GitHub Actions**.
-The [Pages workflow](.github/workflows/deploy.yml) runs on pushes to `master` and can also be started manually. It runs the checks on Node 26 and builds using the GitHub Pages base path, so the same workflow supports a custom domain or a repository subpath. No Node server runs on GitHub Pages.
+The [Pages workflow](.github/workflows/deploy.yml) runs on pushes to `master` and can also be started manually. It runs the checks on Node 26 and builds with `--base=/` for `https://www.danielwyatt.me/`. No Node server runs on GitHub Pages.
 
 The build produces directory indexes for `/`, `/projects/`, `/about/`, and `/contact/`, so direct visits and reloads need no server rewrites. To reproduce a project-site build locally, use `npm run build -- --base=/personal-profile-react/`.
 
