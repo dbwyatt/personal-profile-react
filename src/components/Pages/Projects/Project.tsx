@@ -1,37 +1,32 @@
-import React from 'react';
+import { ArrowUpRight, Layers } from 'lucide-react';
+import { sitePath } from '../../../config';
 
 type Props = {
-  url: string;
+  url?: string;
   title: string;
   description: string;
-  img: string;
+  img?: string;
+  category: string;
+  heading: 'h2' | 'h3';
 };
 
 export default function Project({
   url,
   title,
   description,
-  img
+  img,
+  category,
+  heading: Heading,
 }: Props) {
   return (
     <li className="project">
-      <a target="_blank" href={url} rel="noreferrer">
-        <div className="project-image" style={{ backgroundImage: `url("${img}")` }} />
-      </a>
-      <div className="project-description-container">
-        <div className="project-heading">
-          <h3>
-            {title}
-          </h3>
-          <a target="_blank" href={url} className="project-link" rel="noreferrer">
-            {url.replace(/https?:/, '').replaceAll('/', '')}
-          </a>
-        </div>
-        <div className="project-description">
-          <p>
-            {description}
-          </p>
-        </div>
+      <div className={`project-image${img ? ' project-image--artwork' : ''}`}>
+        {img ? <img src={sitePath(img)} alt="" loading="lazy" /> : <Layers aria-hidden="true" size={48} />}
+      </div>
+      <div className="project-copy">
+        <p className="eyebrow">{category}</p>
+        <Heading>{url ? <a href={url} aria-label={title}>{title} <ArrowUpRight aria-hidden="true" size={18} /></a> : title}</Heading>
+        <p>{description}</p>
       </div>
     </li>
   );

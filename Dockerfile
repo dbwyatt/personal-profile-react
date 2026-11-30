@@ -1,8 +1,10 @@
-FROM node:14.16.0
+FROM node:26-bookworm-slim
 
-COPY ./ /home/default/app
-RUN npm install
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
 
-WORKDIR /home/default/app
+COPY . .
+EXPOSE 5173
 
-ENTRYPOINT ["npm start"]
+CMD ["npm", "start", "--", "--host", "0.0.0.0", "--strictPort"]

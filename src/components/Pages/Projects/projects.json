@@ -1,0 +1,61 @@
+[
+  {
+    "title": "Pinpoint Predictive",
+    "category": "Full-stack development",
+    "description": "Full-stack development for a risk intelligence platform serving property and casualty insurers.",
+    "url": "https://pinpoint.ai/",
+    "img": "img/pinpoint-predictive.webp"
+  },
+  {
+    "title": "Reactful Bytes",
+    "category": "Co-Founder and Owner",
+    "description": "I co-founded and own Reactful Bytes, where we build full-stack web and mobile applications and provide AI consulting.",
+    "url": "https://reactfulbytes.com/",
+    "img": "img/reactful-bytes.svg"
+  },
+  {
+    "title": "Qualtrics",
+    "category": "Full-stack development",
+    "description": "Built custom solutions on top of the Qualtrics experience management platform as a full-stack developer.",
+    "url": "https://www.qualtrics.com/",
+    "img": "img/qualtrics-xm.jpg"
+  },
+  {
+    "title": "Scrimmage",
+    "category": "Reactful Bytes app",
+    "description": "I'm working on a sports scheduling app that helps players find pickup games and organize their own.",
+    "url": "https://scrimmage.app/",
+    "img": "img/scrimmage.webp"
+  },
+  {
+    "title": "Bearing",
+    "category": "Reactful Bytes app",
+    "description": "An AI-powered goal management app I'm building at Reactful Bytes.",
+    "img": "img/bearing.webp"
+  },
+  {
+    "title": "Candor Contracts",
+    "category": "Web application",
+    "description": "Led development of a web application designed to help college students buy, sell, and manage apartment contracts.",
+    "img": "img/Candor-txt.png"
+  },
+  {
+    "title": "GS Trackme",
+    "category": "Developer training",
+    "description": "Provided PHP and JavaScript training for an internal operations system that managed client information and included a chat application.",
+    "url": "https://gstrackme.com/",
+    "img": "img/gstrackme.png"
+  },
+  {
+    "title": "CLSI Art",
+    "category": "Portfolio and CMS",
+    "description": "Built a graphic design portfolio with content management for uploading work, maintaining the home carousel, and updating the site's appearance.",
+    "img": "img/clsi.png"
+  },
+  {
+    "title": "RAMP",
+    "category": "Education tool",
+    "description": "A tool that analyzes student data to help teachers make decisions based on current progress.",
+    "img": "img/ramp.png"
+  }
+]

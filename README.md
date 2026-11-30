@@ -1,46 +1,34 @@
-# Getting Started with Create React App
+# Daniel Wyatt's Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React and TypeScript portfolio built with Vite and hosted on GitHub Pages.
 
-## Available Scripts
+## Local Development
 
-In the project directory, you can run:
+Use Node.js 26 LTS (`nvm use` if you use nvm), then run:
 
-### `npm start`
+```sh
+npm ci
+npm run dev
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Open [http://localhost:5173](http://localhost:5173). `npm start` also starts the dev server.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- `npm test` runs the Vitest suite once.
+- `npm run typecheck` checks the TypeScript source.
+- `npm run lint` runs ESLint.
+- `npm run build` writes the static site to `dist/`.
+- `npm run preview` serves `dist/` locally to inspect a production build.
 
-### `npm test`
+For Docker-based development, run `docker build -t daniel-portfolio .` and then
+`docker run --rm -p 5173:5173 daniel-portfolio`.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## GitHub Pages
 
-### `npm run build`
+In **Settings > Pages > Build and deployment**, set **Source** to **GitHub Actions**.
+The [Pages workflow](.github/workflows/deploy.yml) runs on pushes to `master` and can also be started manually. It runs the checks on Node 26 and builds using the GitHub Pages base path, so the same workflow supports a custom domain or a repository subpath. No Node server runs on GitHub Pages.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+The build produces directory indexes for `/`, `/projects/`, `/about/`, and `/contact/`, so direct visits and reloads need no server rewrites. To reproduce a project-site build locally, use `npm run build -- --base=/personal-profile-react/`.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Content
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+Update company and contact links in [src/config.ts](src/config.ts), work history in [src/components/Pages/Projects/projects.json](src/components/Pages/Projects/projects.json), and the locally bundled portrait in [public/img/daniel-headshot.webp](public/img/daniel-headshot.webp). A project can omit its URL when it no longer has a public site.

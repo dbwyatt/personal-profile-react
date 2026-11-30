@@ -1,9 +1,57 @@
-import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
+import { expect, test } from 'vitest';
 import App from './App';
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+test('marks the active page and links to the static projects page', () => {
+  render(<App page="projects" />);
+
+  expect(screen.getByRole('link', { name: 'Projects', current: 'page' })).toHaveAttribute('href', '/projects/');
+  expect(screen.getByRole('heading', { name: /projects/i, level: 1 })).toBeInTheDocument();
+  expect(screen.getByText(/^Built custom solutions/)).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'RAMP' })).toBeInTheDocument();
+  expect(screen.queryByRole('link', { name: 'RAMP' })).not.toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'GS Trackme' })).toHaveAttribute('href', 'https://gstrackme.com/');
+  expect(screen.getByRole('link', { name: 'Pinpoint Predictive' })).toHaveAttribute('href', 'https://pinpoint.ai/');
+  expect(screen.getByRole('link', { name: 'Reactful Bytes' })).toHaveAttribute('href', 'https://reactfulbytes.com/');
+  expect(screen.getByText('Co-Founder and Owner')).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Scrimmage' })).toHaveAttribute('href', 'https://scrimmage.app/');
+  expect(screen.getByRole('heading', { name: 'Bearing' })).toBeInTheDocument();
+  expect(screen.queryByRole('link', { name: 'Bearing' })).not.toBeInTheDocument();
+});
+
+test('features Daniel, his portrait and what he is currently building on the homepage', () => {
+  render(<App page="home" />);
+
+  expect(screen.getByRole('heading', { name: /Daniel\s*Wyatt/i, level: 1 })).toBeInTheDocument();
+  expect(screen.getByRole('img', { name: 'Daniel Wyatt' })).toHaveAttribute('src', '/img/daniel-headshot.webp');
+  const profile = screen.getByRole('region', { name: /Daniel\s*Wyatt/i });
+  expect(profile).toHaveTextContent('Currently building at Reactful Bytes');
+  expect(within(profile).getByRole('link', { name: 'Reactful Bytes' })).toHaveAttribute('href', 'https://reactfulbytes.com/');
+  expect(screen.getByRole('link', { name: 'Explore my work' })).toHaveAttribute('href', '#selected-work');
+  const selectedWork = screen.getByRole('region', { name: 'Selected work' });
+  expect(within(selectedWork).getAllByRole('heading', { level: 3 }).map((heading) => heading.textContent?.trim())).toEqual([
+    'Pinpoint Predictive',
+    'Reactful Bytes',
+    'Qualtrics',
+  ]);
+});
+
+test('shows Reactful Bytes alongside current and past engineering work on the About page', () => {
+  render(<App page="about" />);
+
+  const career = screen.getByRole('main').querySelector('dl')!;
+  expect(within(career).getAllByRole('link').map((link) => link.textContent?.trim())).toEqual([
+    'Pinpoint Predictive',
+    'Reactful Bytes',
+    'Qualtrics',
+  ]);
+  expect(within(career).getByRole('link', { name: 'Reactful Bytes' })).toHaveAttribute('href', 'https://reactfulbytes.com/');
+  expect(within(career).getByText(/Co-Founder and Owner/)).toBeInTheDocument();
+});
+
+test('offers email and LinkedIn on the contact page', () => {
+  render(<App page="contact" />);
+
+  expect(screen.getByRole('link', { name: 'daniel@danielwyatt.me' })).toHaveAttribute('href', 'mailto:daniel@danielwyatt.me');
+  expect(screen.getByRole('link', { name: 'Find me on LinkedIn' })).toHaveAttribute('href', 'https://www.linkedin.com/in/daniel-b-wyatt');
 });
