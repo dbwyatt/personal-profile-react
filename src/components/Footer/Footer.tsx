@@ -9,7 +9,6 @@ export default function Footer() {
         <nav aria-label="Social">
           <a href={config.linkedin}>LinkedIn <ArrowUpRight aria-hidden="true" size={14} /></a>
           <a href={config.github}>GitHub <ArrowUpRight aria-hidden="true" size={14} /></a>
-          <a href={config.x}>X <ArrowUpRight aria-hidden="true" size={14} /></a>
         </nav>
       </div>
     </footer>

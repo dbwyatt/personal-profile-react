@@ -1,9 +1,8 @@
 const config = {
-  email: 'daniel@danielwyatt.me',
-  company: { name: 'Pinpoint Predictive', url: 'https://pinpoint.ai/' },
+  email: 'hello@danielwyatt.me',
+  company: { name: 'Reactful Bytes', url: 'https://reactfulbytes.com/' },
   linkedin: 'https://www.linkedin.com/in/daniel-b-wyatt',
   github: 'https://github.com/dbwyatt',
-  x: 'https://x.com/dbwyatt23',
 };
 
 export function sitePath(path = '') {

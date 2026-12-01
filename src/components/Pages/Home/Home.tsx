@@ -8,7 +8,7 @@ export default function Home() {
       <section className="profile-band" aria-labelledby="profile-title">
         <div className="shell profile-layout">
           <div className="profile-copy">
-            <p className="eyebrow"><span className="signal" /> Software engineer</p>
+            <p className="eyebrow"><span className="signal" /> Senior Software Engineer</p>
             <h1 id="profile-title">Daniel <span className="surname">Wyatt<span className="period">.</span></span></h1>
             <p className="profile-lede">
               AI goes brrr...and I still read the diff. <br />
@@ -16,7 +16,7 @@ export default function Home() {
               <a href="https://reactfulbytes.com/">Reactful Bytes <ArrowUpRight aria-hidden="true" size={17} /></a>.
             </p>
             <div className="profile-actions">
-              <a className="action" href="#selected-work">Explore my work <ArrowDown aria-hidden="true" size={17} /></a>
+              <a className="action" href="#career-highlights">See career highlights <ArrowDown aria-hidden="true" size={17} /></a>
               <a className="text-action" href={sitePath('contact/')}>Get in touch <ArrowRight aria-hidden="true" size={17} /></a>
             </div>
           </div>
@@ -26,16 +26,16 @@ export default function Home() {
           </figure>
         </div>
       </section>
-      <section id="selected-work" className="work-band" aria-labelledby="work-title" tabIndex={-1}>
+      <section id="career-highlights" className="work-band" aria-labelledby="career-title" tabIndex={-1}>
         <div className="shell">
           <div className="section-heading">
             <div>
-              <p className="eyebrow">Portfolio</p>
-              <h2 id="work-title">Selected work</h2>
+              <p className="eyebrow">Experience</p>
+              <h2 id="career-title">Career Highlights</h2>
             </div>
             <a className="text-action" href={sitePath('projects/')}>All projects <ArrowRight aria-hidden="true" size={17} /></a>
           </div>
-          <ProjectList limit={3} heading="h3" />
+          <ProjectList careerHighlights heading="h3" />
         </div>
       </section>
     </>

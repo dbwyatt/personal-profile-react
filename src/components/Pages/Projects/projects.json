@@ -1,24 +1,29 @@
 [
   {
-    "title": "Pinpoint Predictive",
-    "category": "Full-stack development",
-    "description": "Full-stack development for a risk intelligence platform serving property and casualty insurers.",
-    "url": "https://pinpoint.ai/",
-    "img": "img/pinpoint-predictive.webp"
-  },
-  {
     "title": "Reactful Bytes",
+    "careerHighlight": true,
     "category": "Co-Founder and Owner",
     "description": "I co-founded and own Reactful Bytes, where we build full-stack web and mobile applications and provide AI consulting.",
     "url": "https://reactfulbytes.com/",
     "img": "img/reactful-bytes.svg"
   },
   {
+    "title": "Pinpoint Predictive",
+    "careerHighlight": true,
+    "category": "Full-stack development",
+    "description": "Full-stack development for a risk intelligence platform serving property and casualty insurers.",
+    "url": "https://pinpoint.ai/",
+    "img": "img/pinpoint-predictive.webp",
+    "artworkSize": "compact"
+  },
+  {
     "title": "Qualtrics",
+    "careerHighlight": true,
     "category": "Full-stack development",
     "description": "Built custom solutions on top of the Qualtrics experience management platform as a full-stack developer.",
     "url": "https://www.qualtrics.com/",
-    "img": "img/qualtrics-xm.jpg"
+    "img": "img/qualtrics-xm.jpg",
+    "artworkSize": "compact"
   },
   {
     "title": "Scrimmage",
@@ -34,28 +39,59 @@
     "img": "img/bearing.webp"
   },
   {
+    "title": "On-call Management",
+    "category": "VictorOps and Slack integration",
+    "description": "Built a service that surfaced VictorOps on-call schedules in Slack and automatically updated Slack user groups as rotations changed.",
+    "img": "img/project-on-call.svg"
+  },
+  {
+    "title": "URL Shortener",
+    "category": "Web app and API",
+    "description": "Built a web interface and API for creating and managing shortened URLs.",
+    "img": "img/project-url-shortener.svg"
+  },
+  {
+    "title": "TP-Link Kasa API",
+    "category": "Command-line tool",
+    "description": "Built a Python command-line tool for interacting with Kasa smart home devices.",
+    "img": "img/project-kasa.png"
+  },
+  {
+    "title": "Blocker Buster",
+    "category": "Chrome extension",
+    "description": "Built a personal Chrome extension that automatically dismissed ad-blocker notices when a site offered a close button.",
+    "img": "img/project-blocker-buster.svg"
+  },
+  {
+    "title": "Parents With Purpose",
+    "category": "Full-stack development",
+    "description": "Built a marketing and course site with member dashboards and learning modules for Parents With Purpose.",
+    "img": "img/project-parents-with-purpose.png"
+  },
+  {
     "title": "Candor Contracts",
-    "category": "Web application",
+    "category": "Co-Founder and Full-stack development",
     "description": "Led development of a web application designed to help college students buy, sell, and manage apartment contracts.",
     "img": "img/Candor-txt.png"
   },
   {
     "title": "GS Trackme",
-    "category": "Developer training",
+    "category": "Consulting",
     "description": "Provided PHP and JavaScript training for an internal operations system that managed client information and included a chat application.",
     "url": "https://gstrackme.com/",
     "img": "img/gstrackme.png"
   },
   {
     "title": "CLSI Art",
-    "category": "Portfolio and CMS",
+    "category": "Full-stack development",
     "description": "Built a graphic design portfolio with content management for uploading work, maintaining the home carousel, and updating the site's appearance.",
     "img": "img/clsi.png"
   },
   {
     "title": "RAMP",
-    "category": "Education tool",
+    "category": "Full-stack development",
     "description": "A tool that analyzes student data to help teachers make decisions based on current progress.",
-    "img": "img/ramp.png"
+    "img": "img/ramp.png",
+    "artworkSize": "small"
   }
 ]
