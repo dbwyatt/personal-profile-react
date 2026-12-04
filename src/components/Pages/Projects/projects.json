@@ -69,6 +69,13 @@
     "img": "img/project-parents-with-purpose.png"
   },
   {
+    "title": "The Faux Law Group",
+    "category": "Full-stack development",
+    "description": "Restored the firm's website, repaired broken links, and built custom feeds to bring videos and other content into the site.",
+    "url": "https://fauxlaw.com/",
+    "img": "img/faux-law.png"
+  },
+  {
     "title": "Candor Contracts",
     "category": "Co-Founder and Full-stack development",
     "description": "Led development of a web application designed to help college students buy, sell, and manage apartment contracts.",
